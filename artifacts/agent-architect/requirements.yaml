@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For fluid phase transitions, animated glass panels, and typing indicators"
+  "clsx": "Utility for conditional Tailwind classes"
+  "tailwind-merge": "Utility for merging Tailwind classes"
+
+images:
+  - path: "artifacts/agent-architect/public/images/hero-bg.png"
+    description: "Deep futuristic abstract dark mesh gradient with neon purple and cyan subtle waves, glowing ethereal forms, suitable for a dark glassmorphism SaaS background, 8k resolution"
+    aspect_ratio: "16:9"
+  - path: "artifacts/agent-architect/public/images/avatar-bot.png"
+    description: "A beautiful, minimalist 3D rendering of a futuristic AI assistant core, glowing purple and blue energy inside a sleek dark glass sphere, transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - "Using @workspace/api-client-react for API hooks as specified in the implementation notes."
+  - "Using framer-motion heavily for the wizard step transitions to create a premium feel."
